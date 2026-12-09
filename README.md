@@ -4,6 +4,8 @@
 
 A WarioWare-style rush of 4-second microgames themed on [poidh](https://poidh.xyz), the onchain bounty app on Base where people post bounties, others submit photo proof as claims, contributors vote, and the winning claim gets paid. Some rounds use your phone camera. When you run out of claim tickets you get a shareable **proof card** PNG styled like a poidh claim, with your score and the photos you took during the run.
 
+**Play it: <https://proof-rush.vercel.app>**
+
 **Built for poidh bounty #1584: <https://poidh.xyz/base/bounty/1584>**
 
 ![Open Graph image](og.png)
